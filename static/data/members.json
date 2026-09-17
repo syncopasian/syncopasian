@@ -1,46 +1,13 @@
 [
   {
-    "name": "Gilford Ting",
-    "year": "2026",
-    "roles": ["Stage Director"],
-    "hometown": "Cupertino, CA",
-    "major": "Course 6-2 (Electrical Engineering & Computer Science)",
-    "part": ["Baritone"],
-    "songs": ["Mean It"],
-    "arrangements": ["Mean It"],
-    "blurb": "You'll probably find Gilford either making terrible puns, reading, writing, teaching, optimizing miniscule everyday tasks (like opening doors), or procrastinating by having good conversations with friends! :D"
-  },
-  {
-    "name": "Nicholas Wei",
-    "year": "2026",
-    "roles": ["Social Chair"],
-    "hometown": "Saratoga, CA",
-    "major": "Course 6-3 (Computer Science)",
-    "part": ["Tenor"],
-    "songs": ["Spider", "Spring Day"],
-    "arrangements": ["Anti-Romantic", "Spring Day"],
-    "blurb": "Nicholas enjoys going on hikes, staring at plants and bugs, and embarrassing other Syncos in the hallways."
-  },
-  {
-    "name": "Sarah Park",
-    "year": "2026",
-    "roles": [],
-    "hometown": "Orlando, FL",
-    "major": "Course 7 (Biology)",
-    "part": ["Soprano"],
-    "songs": ["Arcane Medley", "How Can I Love the Heartbreak, You're the One I Love"],
-    "arrangements": ["GODS", "How Can I Love the Heartbreak, You're the One I Love"],
-    "blurb": "If you hear someone singing down dorm row after sunset, it's probably Sarah. Other than that, she's always down for a snowball fight in the winter :)"
-  },
-  {
     "name": "Austin Chen",
     "year": "2027",
-    "roles": ["Music Director"],
+    "roles": ["Social Chair"],
     "hometown": "Lubbock, TX",
     "major": "Course 6-4 (AI & Decision Making), 18 (Mathematics)",
     "part": ["Baritone"],
-    "songs": [],
-    "arrangements": [],
+    "songs": ["She's In The Rain"],
+    "arrangements": ["damn"],
     "blurb": "Austin can often be found scooting around campus and playing poker. He  enjoys hiking, exploring, and staying curious."
   },
   {
@@ -50,14 +17,14 @@
     "hometown": "Seattle, WA",
     "major": "Course 6-3 (Computer Science)",
     "part": ["Alto"],
-    "songs": ["Man Tian Xing Chen Bu Ji Ni", "I Need U", "Cage", "Stellar Moments of Humankind", "Arcane Medley", "GODS", "Spring Day", "Lemon"],
-    "arrangements": ["Cage", "Away", "Lemon"],
+    "songs": ["Man Tian Xing Chen Bu Ji Ni", "I Need U", "Cage", "Stellar Moments of Humankind", "Arcane Medley", "GODS", "Spring Day", "Lemon", "She's In The Rain", "Big Fish"],
+    "arrangements": ["Cage", "Away", "Lemon", "She's In The Rain", "Orange"],
     "blurb": "Catherine can often be found doing random things that probably aren't the best use of her time. But hey, who cares."
   },
   {
     "name": "Alice Liu",
     "year": "2028",
-    "roles": ["Concert Chair"],
+    "roles": [],
     "hometown": "St. Louis, MO",
     "major": "Course 6-4 (AI & Decision Making), 18 (Mathematics)",
     "part": ["Alto"],
@@ -68,18 +35,29 @@
   {
     "name": "Justin Yamaguchi",
     "year": "2028",
-    "roles": [],
+    "roles": ["Music Director"],
     "hometown": "Westwood, MA",
     "major": "Course 18 (Mathematics)",
     "part": ["Bass"],
     "songs": [],
-    "arrangements": [],
+    "arrangements": ["Baka Mitai", "Orange"],
     "blurb": "Justin can usually be found psetting, napping, patrolling the halls of Building 4 searching for an empty practice room."
+  },
+  {
+    "name": "Maxwell Zhou",
+    "year": "2028",
+    "roles": [],
+    "hometown": "London, UK",
+    "major": "Course 12 (Earth, Atmospheric, and Planetary Sciences)",
+    "part": ["Tenor"],
+    "songs": [],
+    "arrangements": [],
+    "blurb": "Maxwell can often be found watching or playing soccer (he meant football), hiking in the mountains or stargazing in the wild. "
   },
   {
     "name": "Raina Wu",
     "year": "2028",
-    "roles": ["Production Chair", "Treasurer"],
+    "roles": ["Production Chair"],
     "hometown": "Seattle, WA",
     "major": "Course 6-3 (Computer Science), 18 (Mathematics)",
     "part": ["Alto"],
@@ -101,18 +79,18 @@
   {
     "name": "Chengyu Li",
     "year": "2029",
-    "roles": ["Publicity Chair", "Music Director"],
+    "roles": ["Publicity Chair", "Tech Chair"],
     "hometown": "Cleveland, OH",
     "major": "Course 11-6 (Urban Science & Planning with Computer Science)",
     "part": ["Alto"],
     "songs": [],
-    "arrangements": [],
+    "arrangements": ["League of Legends Worlds Medley"],
     "blurb": "Chengyu likes to watch a lot of C-drama and is often (and perhaps chronically) online. If you spot a Chengyu in the wild, be careful. She might reference a dead internet meme at you."
   },
   {
     "name": "Henry Jiang",
     "year": "2029",
-    "roles": ["Stage Director"],
+    "roles": ["Stage Director", "Social Chair"],
     "hometown": "Troy, MI",
     "major": "Course 8 (Physics), 18 (Mathematics)",
     "part": ["Bass"],
@@ -123,9 +101,9 @@
   {
     "name": "Isabelle Chan",
     "year": "2029",
-    "roles": ["Publicity Chair"],
+    "roles": ["Treasurer"],
     "hometown": "Houston, TX",
-    "major": "Course 6-7 (Computer Science & Molecular Biology)",
+    "major": "Course 6-3 (Computer Science and Engineering)",
     "part": ["Mezzo"],
     "songs": ["Flowers"],
     "arrangements": [],
@@ -134,35 +112,57 @@
   {
     "name": "Kaiyan Ling",
     "year": "2029",
-    "roles": [],
+    "roles": ["Assistant Music Director"],
     "hometown": "Cherry Hill, NJ",
     "major": "Course 6-4 (AI & Decision Making), 18 (Mathematics)",
     "part": ["Mezzo"],
-    "songs": [],
-    "arrangements": [],
+    "songs": ["Rewrite The Stars", "Big Fish"],
+    "arrangements": ["Stay"],
     "blurb": "Kaiyan enjoys baking (especially banana bread and baguettes), window shopping with friends, and petting her cat."
   },
   {
     "name": "Minghao Zou",
     "year": "2029",
-    "roles": ["Production Chair"],
+    "roles": ["Stage Director", "Production Chair"],
     "hometown": "Santa Clara, CA",
     "major": "Course 6-4 (AI & Decision Making), 8 (Physics)",
     "part": ["Baritone"],
-    "songs": [],
-    "arrangements": [],
+    "songs": ["damn", "Rewrite The Stars"],
+    "arrangements": ["Rewrite The Stars"],
     "blurb": "Minghao is a physicist and amateur poet. He loves starry skies, mountain trails, and sharing laughter with friends :)"
   },
   {
     "name": "Shelly Yang",
     "year": "2029",
-    "roles": [],
+    "roles": ["Concert Chair", "Tech Chair"],
     "hometown": "Reno, NV",
-    "major": "Course 18-C (Mathematics with Computer Science)",
+    "major": "Course 4-B (Art and Design)",
     "part": ["Soprano"],
-    "songs": [],
+    "songs": ["League of Legends Worlds Medley"],
     "arrangements": [],
     "blurb": "Shelly loves producing YouTube videos, writing blog posts, and exploring! She also enjoys to bark/perc."
+  },
+  {
+    "name": "Michael Middlezong",
+    "year": "2030",
+    "roles": [],
+    "hometown": "Paramus, NJ",
+    "major": "Undecided",
+    "part": ["Baritone"],
+    "songs": [],
+    "arrangements": [],
+    "blurb": "Besides singing, Michael enjoys playing poker and video games with friends, learning languages, and having ramen at midnight."
+  },
+  {
+    "name": "Sophie Fu",
+    "year": "2030",
+    "roles": ["Publicity Chair"],
+    "hometown": "Frisco, Texas",
+    "major": "Course 6-5 (Electrical Engineering with Computing)",
+    "part": ["Mezzo"],
+    "songs": [],
+    "arrangements": [],
+    "blurb": "Sophie is usually filming random singing or dancing videos, eating something Asian, or playing pickleball for hours straight."
   }
 ]
 
