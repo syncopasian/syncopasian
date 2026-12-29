@@ -76,18 +76,9 @@ def serve_partial(page):
 
 
 # Serve the main application
+# Serve the main application
 @app.route('/', defaults={'path': ''})
 @app.route('/<path:path>')
-
-@app.route('/sitemap.xml')
-def sitemap():
-    return send_from_directory('.', 'sitemap.xml')
-
-
-@app.route('/robots.txt')
-def robots():
-    return send_from_directory('.', 'robots.txt')
-
 def catch_all(path):
     if path == 'rfp':
         return redirect(
@@ -106,6 +97,16 @@ def catch_all(path):
         )
 
     abort(404)
+
+
+@app.route('/sitemap.xml')
+def sitemap():
+    return send_from_directory('.', 'sitemap.xml')
+
+
+@app.route('/robots.txt')
+def robots():
+    return send_from_directory('.', 'robots.txt')
 
 
 @app.errorhandler(500)
