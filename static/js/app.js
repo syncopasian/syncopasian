@@ -8,46 +8,52 @@ syncopasianApp.config(['$interpolateProvider', function($interpolateProvider) {
 syncopasianApp.config([
   '$stateProvider',
   '$urlRouterProvider',
-  function($stateProvider, $urlRouterProvider) {
-  $stateProvider
-    .state('home', {
-      url: '/home',
-      templateUrl: 'home'
-    })
-    .state('about', {
-      url: '/about',
-      templateUrl: 'about'
-    })
-    .state('current-members', {
-	  url: '/current-members',
-	  templateUrl: 'current-members'
-    })
-    .state('alumni', {
-      url: '/alumni',
-      templateUrl: 'alumni'
-    })
-    .state('gallery', {
-      url: '/gallery',
-      templateUrl: 'gallery'
-    })
-    .state('news', {
-      url: '/news',
-      templateUrl: 'news'
-    })
-    .state('auditions', {
-      url: '/auditions',
-      templateUrl: 'auditions'
-    })
-    .state('contact', {
-      url: '/contact',
-      templateUrl: 'contact'
-    })
-    .state('discography', {
-      url: '/discography',
-      templateUrl: 'discography'
-    })
-  $urlRouterProvider.otherwise('home');
-}]);
+  '$locationProvider',
+  function($stateProvider, $urlRouterProvider, $locationProvider) {
+
+    $locationProvider.html5Mode(true);
+
+    $stateProvider
+      .state('home', {
+        url: '/',
+        templateUrl: '/partials/home'
+      })
+      .state('about', {
+        url: '/about',
+        templateUrl: '/partials/about'
+      })
+      .state('current-members', {
+        url: '/current-members',
+        templateUrl: '/partials/current-members'
+      })
+      .state('alumni', {
+        url: '/alumni',
+        templateUrl: '/partials/alumni'
+      })
+      .state('gallery', {
+        url: '/gallery',
+        templateUrl: '/partials/gallery'
+      })
+      .state('news', {
+        url: '/news',
+        templateUrl: '/partials/news'
+      })
+      .state('auditions', {
+        url: '/auditions',
+        templateUrl: '/partials/auditions'
+      })
+      .state('contact', {
+        url: '/contact',
+        templateUrl: '/partials/contact'
+      })
+      .state('discography', {
+        url: '/discography',
+        templateUrl: '/partials/discography'
+      });
+
+    $urlRouterProvider.otherwise('/');
+  }
+]);
 
 syncopasianApp.factory('membersFactory', ['$http', function($http) {
   return {

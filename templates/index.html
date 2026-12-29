@@ -1,17 +1,21 @@
 <!DOCTYPE html>
 <html lang="en-US">
 
-<script>
-  if (window.location.pathname === '/' && !window.location.hash) {
-    window.location.replace('/#/home');
-  }
-</script>
-
 <head>
-  <title>MIT Syncopasian</title>
-  <meta name="description" content="Website for Syncopasian, MIT's premier East Asian a cappella group">
+  <base href="/">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_description }}">
+  <link rel="canonical" href="{{ canonical_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_description }}">
+  <meta property="og:url" content="{{ canonical_url }}">
   <meta name="keywords" content="MIT, Syncopasian, East Asian, a cappella, singing">
   <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MIT Syncopasian">
+  <meta property="og:description" content="Discover Syncopasian, MIT's co-ed East Asian interest a cappella group. Explore our music, performances, members, and auditions.">
+  <meta property="og:url" content="https://syncopasian.com/">
   <link rel="shortcut icon" href="/static/img/logo_new.png" />
   <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css">
   <link rel="stylesheet" href="/static/css/style.css?v=126" />
@@ -46,7 +50,7 @@
 
 <body ng-app="syncopasian" ng-controller="ShowAuditionController">
   <div class="banner" ng-if="show">
-  Signups for Fall 2026 auditions are now open! Click <a href="#/auditions#audition-info" class="banner-link page-link">here</a> for
+  Signups for Fall 2026 auditions are now open! Click <a href="/auditions#audition-info" class="banner-link page-link">here</a> for
   more information!
   </div>
   <nav class="navbar">
@@ -56,27 +60,27 @@
       <span class="toggle-bar"></span>
       <span class="toggle-bar"></span>
     </span>
-    <a href="#/home" class="index-page" style="text-decoration: none;">
+    <a href="/home" class="index-page" style="text-decoration: none;">
       <img src="/static/img/synco_logo_new.png" class="navbar-logo" alt="Syncopasian's bird logo"></img>
     </a>
     <ul class="navbar-links-list" id="js-menu">
       <li>
-        <a href="#/about" class="my-nav-btn content-page">About</a>
+        <a href="/about" class="my-nav-btn content-page">About</a>
       </li>
       <li>
-        <a href="#/current-members" class="my-nav-btn content-page">Members</a>
+        <a href="/current-members" class="my-nav-btn content-page">Members</a>
       </li>
       <li>
-        <a href="#/discography" class="my-nav-btn content-page">Discography</a>
+        <a href="/discography" class="my-nav-btn content-page">Discography</a>
       </li>
       <li>
-        <a href="#/news" class="my-nav-btn content-page">News</a>
+        <a href="/news" class="my-nav-btn content-page">News</a>
       </li>
       <li ng-if="show">
-        <a href="#/auditions" class="my-nav-btn content-page">Auditions</a>
+        <a href="/auditions" class="my-nav-btn content-page">Auditions</a>
       </li>
       <li>
-        <a href="#/contact" class="my-nav-btn content-page">Contact</a>
+        <a href="/contact" class="my-nav-btn content-page">Contact</a>
       </li>
     </ul>
     <script src="/static/js/toggle_navbar.js"></script>
